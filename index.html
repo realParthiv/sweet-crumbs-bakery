@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumbs Bakery | Meera Desai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0c0c0c;
+            --text-gold: #c9a84c;
+            --text-cream: #f5e6c8;
+            --color-primary: #c9a84c;
+            --color-secondary: #f5e6c8;
+            --color-accent: #8b7333;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-cream);
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .text-gold { color: var(--text-gold); }
+        .border-gold { border-color: var(--text-gold); }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--text-gold);
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after { width: 100%; }
+        .hero-clip { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 px-12 py-8 flex justify-between items-center mix-blend-difference">
+        <a href="index.html" class="text-2xl tracking-tighter uppercase font-bold text-gold">Sweet Crumbs</a>
+        <div class="flex gap-8 text-sm uppercase tracking-widest">
+            <a href="index.html" class="nav-link relative">Home</a>
+            <a href="about.html" class="nav-link relative">About</a>
+            <a href="work.html" class="nav-link relative">Work</a>
+            <a href="contact.html" class="nav-link relative">Contact</a>
+        </div>
+    </nav>
+
+    <header class="h-screen flex flex-col justify-center items-center text-center px-4">
+        <div class="overflow-hidden mb-6">
+            <h1 class="hero-title text-7xl md:text-9xl mb-4 font-serif italic text-gold">Meera Desai</h1>
+        </div>
+        <p class="hero-subtitle max-w-xl text-lg opacity-80 mb-10 leading-relaxed">Artisan pastry chef crafting edible centerpieces for life's most precious celebrations in Ahmedabad.</p>
+        <a href="work.html" class="hero-cta border border-gold px-10 py-4 hover:bg-gold hover:text-black transition-all duration-500 uppercase tracking-[0.2em] text-sm">Explore Gallery</a>
+    </header>
+
+    <section id="about-section" class="py-32 px-12 md:px-24 grid md:grid-cols-2 gap-16 items-center">
+        <div>
+            <h2 class="text-5xl mb-8 leading-tight">Elevating<br><span class="text-gold italic">The Art of Pastry</span></h2>
+            <p class="text-lg opacity-70 leading-loose">Sweet Crumbs Bakery is a premium artisan patisserie specializing in handcrafted wedding cakes and bespoke birthday creations. Every creation is a fusion of professional technique and soulful artistry.</p>
+        </div>
+        <div class="h-96 border border-white/10 p-2">
+            <div class="w-full h-full bg-neutral-900 flex items-center justify-center opacity-50">Image Placeholder</div>
+        </div>
+    </section>
+
+    <section id="featured-work" class="py-32 bg-neutral-900/30">
+        <div class="px-12 md:px-24">
+            <h3 class="text-4xl mb-16 text-center text-gold italic">Featured Creations</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group cursor-pointer">
+                    <div class="h-[400px] bg-neutral-800 mb-6 transition-all duration-700 group-hover:scale-95"></div>
+                    <h4 class="text-xl mb-2">The Royal Wedding Tier</h4>
+                    <p class="text-sm opacity-60">5-layer fondant with gold leaf.</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="h-[400px] bg-neutral-800 mb-6 transition-all duration-700 group-hover:scale-95"></div>
+                    <h4 class="text-xl mb-2">Bloom Box</h4>
+                    <p class="text-sm opacity-60">Floral-inspired cupcakes.</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="h-[400px] bg-neutral-800 mb-6 transition-all duration-700 group-hover:scale-95"></div>
+                    <h4 class="text-xl mb-2">Midnight Velvet</h4>
+                    <p class="text-sm opacity-60">Rich dark chocolate finish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center border-t border-white/10">
+        <h2 class="text-3xl mb-8 font-serif">Sweet Crumbs Bakery</h2>
+        <div class="flex justify-center gap-8 mb-8">
+            <a href="https://instagram.com/sweetcrumbs.in" class="hover:text-gold transition">Instagram</a>
+            <a href="https://facebook.com/sweetcrumbsbakery" class="hover:text-gold transition">Facebook</a>
+            <a href="mailto:hello@sweetcrumbs.in" class="hover:text-gold transition">hello@sweetcrumbs.in</a>
+        </div>
+        <p class="text-xs uppercase tracking-[0.2em] opacity-40">&copy; 2024 Meera Desai. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const lenis = new Lenis();
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        gsap.from(".hero-title", { y: 100, opacity: 0, duration: 1.5, ease: "power4.out" });
+        gsap.from(".hero-subtitle, .hero-cta", { y: 50, opacity: 0, duration: 1.5, delay: 0.5, stagger: 0.2 });
+
+        gsap.utils.toArray("#about-section, #featured-work").forEach((section) => {
+            gsap.from(section, {
+                scrollTrigger: {
+                    trigger: section,
+                    start: "top 80%",
+                },
+                opacity: 0,
+                y: 50,
+                duration: 1
+            });
+        });
+    </script>
+</body>
+</html>

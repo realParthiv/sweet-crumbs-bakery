@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "site_name": "sweet-crumbs-bakery",
+    "subject": "Meera Desai, artisan pastry chef and owner of Sweet Crumbs Bakery",
+    "about_summary": "Sweet Crumbs Bakery is a premium artisan patisserie in Ahmedabad, specializing in handcrafted wedding cakes, bespoke birthday creations, and elegant dessert boxes. Founded by Meera Desai, the bakery blends professional pastry training with a passion for creating delicious, visually stunning centerpieces for life's most precious celebrations.",
+    "email": "hello@sweetcrumbs.in"
+  },
+  "theme": {
+    "mood": "luxury",
+    "primary_color": "#D4AF37",
+    "font_display": "Playfair Display",
+    "font_body": "Montserrat"
+  },
+  "pages": [
+    "index",
+    "about",
+    "work",
+    "contact"
+  ],
+  "featured_work": [
+    {
+      "title": "The Royal Wedding Tier",
+      "description": "A sophisticated 5-layer fondant cake adorned with intricate gold leaf detailing."
+    },
+    {
+      "title": "Bloom Box",
+      "description": "Custom floral-inspired cupcake arrangements perfect for elegant gifting."
+    },
+    {
+      "title": "Midnight Velvet",
+      "description": "Signature rich dark chocolate celebration cake with a velvety finish."
+    }
+  ],
+  "social_links": [
+    {
+      "platform": "Instagram",
+      "url": "https://instagram.com/sweetcrumbs.in"
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://facebook.com/sweetcrumbsbakery"
+    }
+  ]
+}
