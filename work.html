@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work | Sweet Crumbs Bakery | Meera Desai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0c0c0c;
+            --text: #e8d5a3;
+            --gold: #c9a84c;
+            --color-primary: #0c0c0c;
+            --color-secondary: #e8d5a3;
+            --color-accent: #c9a84c;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Montserrat', sans-serif;
+            cursor: default;
+        }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .gold-border { border: 1px solid rgba(201, 168, 76, 0.3); }
+        .gold-text { color: var(--color-accent); }
+        .work-card:hover .overlay { opacity: 1; }
+        .work-card:hover img { transform: scale(1.05); }
+    </style>
+</head>
+<body class="selection:bg-[#c9a84c] selection:text-black">
+
+    <nav class="fixed w-full z-50 flex justify-between items-center px-12 py-8">
+        <a href="index.html" class="text-2xl tracking-tighter uppercase font-bold">Sweet Crumbs</a>
+        <div class="flex gap-8 text-sm uppercase tracking-widest">
+            <a href="index.html" class="hover:text-[#c9a84c] transition-colors">Home</a>
+            <a href="about.html" class="hover:text-[#c9a84c] transition-colors">About</a>
+            <a href="work.html" class="gold-text border-b border-[#c9a84c]">Work</a>
+            <a href="contact.html" class="hover:text-[#c9a84c] transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <main class="pt-32 pb-20 px-12 max-w-7xl mx-auto">
+        <header class="mb-24">
+            <h1 class="text-7xl mb-6">Culinary Artistry</h1>
+            <p class="text-xl max-w-xl opacity-80 italic">A curated selection of bespoke creations, where architecture meets confectionery design.</p>
+        </header>
+
+        <section class="grid grid-cols-1 gap-32">
+            
+            <div class="work-card group relative overflow-hidden" data-scroll>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="h-[500px] w-full bg-[#1a1a1a] flex items-center justify-center border border-[#c9a84c]/20">
+                        <span class="text-xs uppercase tracking-widest opacity-40 italic">Royal Wedding Tier</span>
+                    </div>
+                    <div>
+                        <span class="gold-text text-sm uppercase tracking-[0.2em]">Signature Collection</span>
+                        <h2 class="text-5xl mt-4 mb-6">The Royal Wedding Tier</h2>
+                        <p class="leading-relaxed opacity-70">A sophisticated 5-layer fondant cake adorned with intricate gold leaf detailing, designed to be the crowning centerpiece of life's most elegant celebrations.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card group relative overflow-hidden" data-scroll>
+                <div class="grid md:grid-cols-2 gap-12 items-center flex-row-reverse">
+                    <div class="h-[500px] w-full bg-[#1a1a1a] flex items-center justify-center border border-[#c9a84c]/20">
+                        <span class="text-xs uppercase tracking-widest opacity-40 italic">Bloom Box</span>
+                    </div>
+                    <div>
+                        <span class="gold-text text-sm uppercase tracking-[0.2em]">Bespoke Gifting</span>
+                        <h2 class="text-5xl mt-4 mb-6">Bloom Box</h2>
+                        <p class="leading-relaxed opacity-70">Custom floral-inspired cupcake arrangements. Each piece is meticulously piped by hand, capturing the fleeting beauty of a blooming garden in a singular, decadent box.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card group relative overflow-hidden" data-scroll>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="h-[500px] w-full bg-[#1a1a1a] flex items-center justify-center border border-[#c9a84c]/20">
+                        <span class="text-xs uppercase tracking-widest opacity-40 italic">Midnight Velvet</span>
+                    </div>
+                    <div>
+                        <span class="gold-text text-sm uppercase tracking-[0.2em]">Classic Collection</span>
+                        <h2 class="text-5xl mt-4 mb-6">Midnight Velvet</h2>
+                        <p class="leading-relaxed opacity-70">Signature rich dark chocolate celebration cake with a velvety finish. A study in texture and depth, engineered for those with a refined palate for cocoa.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="py-20 border-t border-[#c9a84c]/20 text-center">
+        <h2 class="text-3xl mb-8">Sweet Crumbs Bakery</h2>
+        <div class="flex justify-center gap-6 mb-8 text-sm uppercase tracking-widest">
+            <a href="https://instagram.com/sweetcrumbs.in" class="hover:text-[#c9a84c]">Instagram</a>
+            <a href="https://facebook.com/sweetcrumbsbakery" class="hover:text-[#c9a84c]">Facebook</a>
+        </div>
+        <p class="opacity-50 text-sm">© 2024 Meera Desai. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const lenis = new Lenis();
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        gsap.registerPlugin(ScrollTrigger);
+
+        gsap.from(".work-card", {
+            y: 100,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.2,
+            scrollTrigger: {
+                trigger: ".work-card",
+                start: "top 80%"
+            }
+        });
+    </script>
+</body>
+</html>
